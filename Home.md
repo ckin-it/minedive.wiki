@@ -23,3 +23,5 @@ While currently all request are satisfied by letting L2 peers returning you resu
 * [[Adding search strategy]]
 * [[Features]]
 * [[Roadmap]]
+* [[Related projects]]
+* [[Relevant literature]]
