@@ -8,21 +8,21 @@ WARNING: missing nonce differentiation, each nonce is used twice.
 
 Gene Wilder (gateway) has asked peers to William Shatner (Websocket Server) a couple of times and got Alice (with alias Aquaman) and Bob (with alias Batman).
 
-Alice ask Gene Wilder for more L2 peers.
+Alice asks Gene Wilder for more L2 peers.
 
-Gene Wilder send Batman to Alice (with flag initiator), and sends also Aquaman to Bob (without flag initiator).
+Gene Wilder sends Batman to Alice (with flag initiator), and sends also Aquaman to Bob (without flag initiator).
 
-Alice ask William Shatner key for (Batman, Gene Wilder) with flag initiator it gets:
+Alice asks William Shatner key for (Batman, Gene Wilder) with flag initiator it gets:
 
     {alias: Batman, pk: B64_BobK=, nonce: B64_BobNONCE=}
 
 William Shatner will increment Bob nonce.
 
-Bob ask William Shatner key for (Aquaman, Gene Wilder) without flag initiator it gets:
+Bob asks William Shatner key for (Aquaman, Gene Wilder) without flag initiator it gets:
 
     {alias: Aquaman, pk: B64_AliceK=}
 
-Alice (the initiator) when ready send a message to Bob (which she knows as Batman) containing a new key, via Gene Wilder, encrypting it using Bob public key and the Nonce. If after a timeout Alice do not receive a response it will resend the message as it is.
+Alice (the initiator) when ready sends a message to Bob (which she knows as Batman) containing a new key, via Gene Wilder, encrypting it using Bob public key and the Nonce. If after a timeout Alice do not receive a response it will resend the message as it is.
 
 Further messages will be encrypted with this secret key and an internal nonce (prefixed with i by Alice, and prefixed by n by Bob).
 
