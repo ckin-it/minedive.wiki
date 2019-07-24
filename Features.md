@@ -17,7 +17,7 @@ Users should be able to select L2 peers according to their common interests, in 
 ## Search
 
 ### fallback on traditional search engines
-_minedive_ is able to proxy searches on traditional search engines such as Google, DuckDuckGo, Bing and more
+_minedive_ is able to proxy searches on traditional search engines such as Google, DuckDuckGo, Bing and more. By proxying we try to evade search engines tracking and profiling.
 
 ### web crawling
 
@@ -25,5 +25,10 @@ _minedive_ is able to proxy searches on traditional search engines such as Googl
 ### keyword extraction
 
 ### history and bookmarks processing
+
+## Headless client
+
+In order to encourage _minedive_ network growth we are developing an headless client that could be put 
+
 
 ## Options
