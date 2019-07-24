@@ -28,8 +28,11 @@ L2 publising is implemented by two messages:
 
 # Message routing is implemented by just one message:
 
+* unreachable - this message notify a fwd request to an L2 has not been possible because the L2 peer is unreachable, it contains the following fields:
+    - "l2" the alias of the unreachable L2 peers
+
 * fwd - this message asks for routing an L2 message, it contains the following fields:
     - "from" OPTIONAL, NOT USED, the "name" of the issuing peer
     - "ori" OPTIONAL the L2 alias valid through the issuing peer of the message origin
-    - "to" OPTIONAL the L2 alias valid through the receiving peer
+    - "to" the L2 alias valid through the receiving peer (or the L1 name in case of the final destination)
     - "msg" the encrypted L2 message
