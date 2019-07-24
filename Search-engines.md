@@ -16,4 +16,5 @@ Google off no API, the current implementation is ugly but it works.
 ### Duckduckgo
 
 https://api.duckduckgo.com/api
+
 http://api.duckduckgo.com/?q=minidive&format=json
