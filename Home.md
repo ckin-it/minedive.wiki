@@ -19,6 +19,7 @@ While currently all request are satisfied by letting L2 peers returning you resu
 * [[L1 protocol]]
 * [[L2 protocol]]
 * [[Search engines]]
+* [[Overcoming extensions limitations]]
 * [[URL keyword matching]]
 * [[Adding search strategy]]
 * [[Features]]
