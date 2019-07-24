@@ -8,7 +8,6 @@ All following messages contains the "type" field.
 
 # Heartbeat
 
-the heartbeat and pinging is implemented by two messages:
 * "ping" - the ping message contains the following fields:
     - "from" the peer pinging, NOT USED
     - "text" containing the current time in milliseconds
@@ -19,14 +18,13 @@ the heartbeat and pinging is implemented by two messages:
 
 # L2 publishing
 
-L2 publising is implemented by two messages:
 * "getl2" - a request for more L2 peers, containing the following fields:
     - "from" the peer asking for more peers, NOT USED
 * "l2" - a message pushing L2 peers, e.g. issued upon "getl2" reception, it contains the following fields:
     - "from" the gw pushing L2 peers, NOT USED
     - "l2" a list of L2 alias valid through the peer issuing the message
 
-# Message routing is implemented by just one message:
+# Message routing
 
 * unreachable - this message notify a fwd request to an L2 has not been possible because the L2 peer is unreachable, it contains the following fields:
     - "l2" the alias of the unreachable L2 peers
