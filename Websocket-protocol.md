@@ -12,26 +12,26 @@ Server to Peer messages:
 
 * username - this message is currently just logged by the Peer
 * key - reply to "getkey" message, it contains the fields:
- - "alias" containing the alias of the L2 peer for which we asked the key
- - "key" the Public key for the L2 peer identified by "alias"
+    - "alias" containing the alias of the L2 peer for which we asked the key
+    - "key" the Public key for the L2 peer identified by "alias"
 
 * alias - NOT USED
 * offer - the WebRTC data channel offer, it is used to initiate the direct connection, relied from another peer, it contains the following fields:
- - "name" the peer issuing the offer
- - "target" the peer receiveing the offer (could be stripped)
- - "sdp" session description protocol [RFC4566] containing Interactive Connectivity Establishment (ICE) candidates [RFC5245] for the issuing peer, a list of possible ways (IP/ports) to directly connect to it, see SDP example
+    - "name" the peer issuing the offer
+    - "target" the peer receiveing the offer (could be stripped)
+    - "sdp" session description protocol [RFC4566] containing Interactive Connectivity Establishment (ICE) candidates [RFC5245] for the issuing peer, a list of possible ways (IP/ports) to directly connect to it, see SDP example
 
 * answer - the WebRTC data channel answer to offer, relied from another peer, it contains the following fields:
- - "name" the peer issuing the answer, receiving the offer
- - "target" the peer receiveing the answer, this peer (could be stripped)
- - "sdp" session description protocol [RFC4566] containing Interactive Connectivity Establishment (ICE) candidates [RFC5245] compatible with the SDP issued by the target
+    - "name" the peer issuing the answer, receiving the offer
+    - "target" the peer receiveing the answer, this peer (could be stripped)
+    - "sdp" session description protocol [RFC4566] containing Interactive Connectivity Establishment (ICE) candidates [RFC5245] compatible with the SDP issued by the target
 
 * message - allowing relying messages from a specific peer, currently unused
 * rejectedusername - this message is currently just logged by the Peer
 * userlist - this message is issued as a reply to "getpeers". In the field "users" contains a list of users (currently 1) in the following format:
- - "name" the peer username
- - "alias" the peer alias with which the receiver will use with L2 peers
- - "contact", 1 if the receiver is supposed to issue the direct connection offer, 0 otherwise
+    - "name" the peer username
+    - "alias" the peer alias with which the receiver will use with L2 peers
+    - "contact", 1 if the receiver is supposed to issue the direct connection offer, 0 otherwise
 
 Unused fields:
 * "date"
@@ -40,14 +40,14 @@ Peer to Server messages (all messages contains the "type" field, omitted in desc
 
 * message - NOT USED allowing messages to a specific peer, currently unused
 * getkey - message to ask for an L2 peer key, it contains the following fields:
- - "pk" currently not used, as the key is the same given during registration
- - "alias" an L2 alias for the peer we are asking the key for
- - "gw" the L1 name for peer which will relay messages to the L2 peer (needed to decrypt the alias by the server)
+    - "pk" currently not used, as the key is the same given during registration
+    - "alias" an L2 alias for the peer we are asking the key for
+    - "gw" the L1 name for peer which will relay messages to the L2 peer (needed to decrypt the alias by the server)
 * getalias - NOT USED ask a valid L2 alias for an L1 peer we have in list
 * getpeers - this message allows the Peer to ask for peers to which connect, all fields are unused.
 * username - registration message, this message allows the Peer to present itself, upon reception of this message the Server create and initialize the peer entry, the message contains the following fields:
- - "name" the desired username, an alpahnumeric string of 10 characters (0.8*10e18 possible combinations)
- - "pk" the Peer public key 32 bytes encoded in base64
+    - "name" the desired username, an alpahnumeric string of 10 characters (0.8*10e18 possible combinations)
+    - "pk" the Peer public key 32 bytes encoded in base64
 
 All Peer to Server messages contain the following currently unused fields:
 * "date" epoch date of the message (currently unused)
