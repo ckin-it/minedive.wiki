@@ -10,8 +10,9 @@ that file should also:
 
 ### Google
 
-Currently it is implemented in background.js, to be ported in the external search_engine 
-Google off no API, the current implementation is ugly but it works.
+Currently it is implemented in background.js, to be ported in the external search_engine
+
+Google offers no API, the current implementation is ugly but it works.
 
 ### Duckduckgo
 
