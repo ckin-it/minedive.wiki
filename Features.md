@@ -1,0 +1,29 @@
+# Privacy
+
+## anonymity
+Major efforts have been put in the attempt to escape or mitigate pervasive user profiling and tracking performed by top players in the search engines industry. With _minedive_ search is performed hiding user information such as IP.
+
+## optional identity disclosure
+In order to allow community features optionally a user can disclose his identity to selected people by directly sharing with him his public key.
+
+## P2P networking
+
+### L1 neighbours selection policy
+As userbase grows, better selection of L1 peers should be implemented. Locality and low latency links should be privileged while preserving anonimity
+
+### interest based user clustering
+Users should be able to select L2 peers according to their common interests, in order to receive better quality results
+
+## Search
+
+### fallback on traditional search engines
+_minedive_ is able to proxy searches on traditional search engines such as Google, DuckDuckGo, Bing and more
+
+### web crawling
+
+
+### keyword extraction
+
+### history and bookmarks processing
+
+## Options
