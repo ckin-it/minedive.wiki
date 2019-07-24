@@ -2,6 +2,8 @@
 
 ### current model
 
+WARNING: missing symmetric nonce differentiation, each nonce is used twice.
+
 ### tentative model (under scrutiny)
 
 Gene Wilder (gateway) has asked peers to William Shatner (Websocket Server) a couple of times and got Alice (with alias Arlice) and Bob (with alias Brob).
@@ -20,8 +22,8 @@ Brob ask William Shatner key for (Arlice, Gene Wilder) without flag initiator it
 
     {alias: Arlice, pk: B64_ArliceK=}
 
-Alice (the initiator) when ready send a message to Brob containing a new key, encrypting it using Brob public key and the Nonce.
+Alice (the initiator) when ready send a message to Brob containing a new key, encrypting it using Brob public key and the Nonce. If after a timeout Alice do not receive a response it will resend the message as it is.
 
 Further messages will be encrypted with this secret key and an internal nonce (prefixed with i by Alice, and prefixed by n by Bob).
 
-N.B. William Shatner needs to be able to tell Bob his key depleted nonces.
+N.B. William Shatner needs to be able to tell Bob his key depleted nonces, after being the non initiator 2^24 times.
