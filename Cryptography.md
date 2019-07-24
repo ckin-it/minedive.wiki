@@ -1,3 +1,12 @@
+## L2 Aliases
+
+When Alice asks William Shatner (Websocket Server) for more peers, she get the name of such new peers and as well an alias.
+
+Such alias is implemented by encoding in BASE64 the concatenation of a nonce and encryption(username, secret key associated to Alice, nonce).
+
+Such alias means "Bob trough Alice" and it needs the following properties:
+* any peer other than Alice and William Shatner should not be able to reverse to a username
+
 ## L2 key exchange
 
 ### current model
