@@ -22,4 +22,4 @@ While currently all request are satisfied by letting L2 peers returning you resu
 * [[URL keyword matching]]
 * [[Adding search strategy]]
 * [[Features]]
-* [[Roapmap]]
+* [[Roadmap]]
