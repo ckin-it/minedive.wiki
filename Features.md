@@ -1,7 +1,7 @@
 # Privacy
 
 ## anonymity
-Major efforts have been put in the attempt to escape or mitigate pervasive user profiling and tracking performed by top players in the search engines industry. With _minedive_ search is performed hiding user information such as IP.
+Major efforts have been put in the attempt to escape or mitigate pervasive user profiling and tracking performed by top players in the search engines industry. With **minedive** search is performed hiding user information such as IP address, cookies, etc.
 
 ## optional identity disclosure
 In order to allow community features optionally a user can disclose his identity to selected people by directly sharing with him his public key.
@@ -32,3 +32,12 @@ In order to encourage _minedive_ network growth we are developing an headless cl
 
 
 ## Options
+
+See [[options]]
+
+# Communities
+Communities are going to be implemented sending an opaque string to the server, giving a virtual isolated server for all members.
+
+## community comments
+[[community comments]]
+
