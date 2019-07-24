@@ -15,6 +15,8 @@ While currently all request are satisfied by letting L2 peers returning you resu
 
 # ToC
 
+* [[Architecture]]
+* [[Cryptography]]
 * [[Websocket protocol]]
 * [[L1 protocol]]
 * [[L2 protocol]]
