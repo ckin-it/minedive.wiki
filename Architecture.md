@@ -1,5 +1,5 @@
 
-Minedive leverages on the following protocols:
+**minedive** leverages on the following protocols:
 
 * [[Websocket protocol]]
 * [[L1 protocol]]
