@@ -21,7 +21,6 @@ While currently all request are satisfied by letting L2 peers returning you resu
 * [[Antimalware]]
 * [[Overcoming extensions limitations]]
 * [[URL keyword matching]]
-* [[Adding search strategy]]
 * [[Features]]
 * [[Roadmap]]
 * [[Related projects]]
