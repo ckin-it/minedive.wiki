@@ -19,7 +19,11 @@ Extract a document we can analyze: remove HTML, handle iframes and JS?
 # keyword extraction from text
 
 Identify a set of terms describing the document obtained.
-With regards to literature we want to keep less state.
+With regards to literature:
+- minimal linguist knowledge
+- no domain knowledge (TBD?)
+- we want to keep less state
+- no iteration
 
 [P. Turney. 1999. Learning to extract keyphrases from text. Technical report, National Research Council, Institute for Information Technology.](https://arxiv.org/pdf/cs/0212013.pdf)
 
@@ -30,3 +34,7 @@ With regards to literature we want to keep less state.
 [Matsuo, Y. and Ishizuka, M., 2004. Keyword extraction from a single document using word co-occurrence statistical information. International Journal on Artificial Intelligence Tools, 13(01), pp.157-169.](https://www.aaai.org/Papers/FLAIRS/2003/Flairs03-076.pdf)
 
 [Mark Hall, Eibe Frank, Geoffrey Holmes, Bernhard Pfahringer, Peter Reutemann, and Ian H. Witten. 2009. The WEKA data mining software: an update. SIGKDD Explor. Newsl. 11, 1 (November 2009), 10-18. DOI=http://dx.doi.org/10.1145/1656274.1656278](https://www.researchgate.net/profile/Mark_Hall6/publication/221900777_The_WEKA_data_mining_software_An_update/links/09e41507f01ad2a029000000.pdf)
+
+In addition, TextRank could be useful for keyword weighting:
+
+[Mihalcea, R. and Tarau, P., 2004. Textrank: Bringing order into text. In Proceedings of the 2004 conference on empirical methods in natural language processing (pp. 404-411).](https://www.aclweb.org/anthology/W04-3252)
