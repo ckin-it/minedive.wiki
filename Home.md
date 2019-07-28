@@ -1,5 +1,6 @@
 # Abstract
 
+
 **minedive** is a browser extension aiming to allow users to search the web while preserving their anonymity and privacy.
 
 **minedive** instances connect each-other (via WebRTC data channels) forming a 2 layers P2P network. The lower layer (L1) provides routing, the upper layer (L2) provides anonymous and encrypted communication among peers acting as a MIX network. This architecture guarantees that peers which know your IP address (L1) do not know search data for (L2) and vice-versa.
