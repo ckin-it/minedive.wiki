@@ -1,17 +1,14 @@
 # Abstract
 
+**minedive** is a browser extension aiming to allow users to search the web while preserving their anonymity and privacy.
 
-**minedive** is a browser extension aiming to allow users to search the web while preserving their anonymity.
+**minedive** instances connect each-other (via WebRTC data channels) forming a 2 layers P2P network. The lower layer (L1) provides routing, the upper layer (L2) provides anonymous and encrypted communication among peers acting as a MIX network. This architecture guarantees that peers which know your IP address (L1) do not know search data for (L2) and vice-versa.
 
-**minedive** extensions connect (via WebRTC data channels) among them forming a 2 layers P2P network. The lower layer (L1) provides routing, the upper layer (L2) provides anonimous and encrypted communication among peers acting as a MIX network. This architecture guarantees that peers which know your IP address (L1) do not know what you are searching for (L2) and viceversa.
+A central (websocket) server is needed to find and connect with L1 peers, and to exchange keys with L2 peers, but no search goes through it. Default server can be overridden by users who want to run their own (using our version on github or a custom one).
 
-While a central (websocket) server is needed to find and connect with L1 peers, and to exchange keys with L2 peers, no search goes through it, the users could setup and operate their own websocket server (the code, as the one of the extension is opensource) and change it in the extensions.
+Users can also set the extension to pick peers from a given community (identified by an opaque tag).
 
-Even disconnecting from the websocket server the peers keep working together.
-
-Users can also configure the extensions to be limited in their interactions in a given community (identified by an opaque tag).
-
-While currently all request are satisfied by letting L2 peers returning you results from the first google page, and this will stay as a fallback, the plan is to implement web crawling on peers, starting from keyword extraction on bookmarks and history with open ranking algorithms, being transparent with users on used techniques and open to suggestions.
+While currently all requests are satisfied by letting L2 peers return results from the 1st google page, and this will stay as a fallback, we plan to implement web crawling on peers, doing keyword extraction from URLs in local bookmarks and history and ranking with open algorithms, being transparent with users about which techniques are used and open to suggestions.
 
 # ToC
 
