@@ -19,6 +19,8 @@ While currently all request are satisfied by letting L2 peers returning you resu
 * [[Cryptography]]
 * [[Search engines]]
 * [[Antimalware]]
+* [[Crawling]]
+* [[Keyword extraction]]
 * [[Overcoming extensions limitations]]
 * [[URL keyword matching]]
 * [[Features]]
