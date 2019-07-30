@@ -1,5 +1,7 @@
 ## Existing P2P search engines
 
+The world of P2P search engines is not crowded at all, the only projects that reached a consistent user base are:
+
 ### [YaCy](https://yacy.net)
 YaCy at this time is the only P2P search engine with a consistent user base.
 It runs as a stand-alone cross-platform appliance and provides a crawler, indexing, storage and a web-based UI.
@@ -33,6 +35,8 @@ CONS:
 
 ## Privacy focused search engines
 
+There is a variety of search engines, both commercial and open-source, that despite their centralized approach, are focused on user privacy. Main examples are:
+
 ### [SearX](https://searx.me/)
 SearX is an open source search engine that could be either consulted through its website or installed on self hosted to run as a stand alone (private) search engine. Unluckily, when used on the internet, being basically a broker for google and other search engines results, we found it unable to provide valuable content, due to API errors from Google and others.
 
@@ -49,9 +53,11 @@ This policy is not enforced by design choices in the engine architecture, but re
 
 ## NGIZero Projects
 
+**minedive** aims to leverage the progress made by existing NGIZero projects and bring their achievements inside ours. We believe NGIZero ecosystem will greatly improve the level of collaboration between Open-source projects in the same areas, heading to solutions deeply rooted inside the community.
+
 ### librarian
 librarian plans to make a network of federated search brokers.
-Users run a broker on their own computer using a browser plugin. In this architecture the broker can safely analyze the user's behavior to improve search results as the data is accumulated on a per-user basis on disconnected computers.
+Users run a broker on their own computer using a browser plugin. In this architecture the broker can safely analyze the user's behaviour to improve search results as the data is accumulated on a per-user basis on disconnected computers.
 This approach is somehow similar to that of **minedive**, but we are not aware of the way it is addressing privacy and anonymity concerns.
 
 ### SCION-Swarm
