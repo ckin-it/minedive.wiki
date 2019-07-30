@@ -69,4 +69,12 @@ The project will implement a system that allows such isolated networks to also p
 We are not interested in commercial exploitation (advertising) of **minedive**, but finding out how this project works at network level could be beneficial for **minedive**.
 
 ### Searx
-SearX [engines](https://github.com/asciimoo/searx/tree/master/searx/engines) are very valuable for *minedive* in order to find out how to get results from a wide variety of existing search engines, in order to use them as fallback results in our project.
+SearX [engines](https://github.com/asciimoo/searx/tree/master/searx/engines) are very valuable for **minedive** in order to find out how to get results from a wide variety of existing search engines, in order to use them as fallback results in our project.
+
+### Mynij
+Mynij believes that Web search will eventually run offline for legal, technical and economic rationale. This is why it is building a general purpose Web search engine that runs offline and fits into a smartphone. It can provide fast results with better accuracy than online search engines. It protects privacy and freedom of expression against recent forms of digital censorship. It reduces the cost of online advertising for small businesses. It brings search algorithms and information presentation under end-user control. And you control its availability: as long as you have a copy and a working device, it can work.
+We share the worries exposed by Mynij and think efficient offline storage might be a good solution to preserve net freedom and neautrality.
+
+### Sonar
+Sonar is a project to research and build a toolkit for decentralized search. The project will provide a library that allows to create, share, and query search indexes, that we could possibly integrate inside **minedive**.
+One of their aim is to also provide users with machine learning powered ranking, and we are very interested in finding out how this will be addressed.
