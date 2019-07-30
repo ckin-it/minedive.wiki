@@ -62,5 +62,5 @@ We think the outcome of this project could be very beneficial to the way **mined
 The project will implement a system that allows such isolated networks to also provide search and advertising capabilities, making it easier to find local services, and ensuring that local enterprises can promote their services to members of their communities, without requiring the loss of capital from their communities in the form of advertising costs. The project will then trial this system with a number of pilot communities, in order to learn how to make such a system best serve its purpose.
 We are not interested in commercial exploitation (advertising) of **minedive**, but finding out how this project works at network level could be beneficial for **minedive**.
 
-###Searx
+### Searx
 SearX [engines](https://github.com/asciimoo/searx/tree/master/searx/engines) are very valuable for *minedive* in order to find out how to get results from a wide variety of existing search engines, in order to use them as fallback results in our project.
