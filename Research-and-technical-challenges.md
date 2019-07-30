@@ -1,6 +1,8 @@
 ## MIX networks and P2P features for anonymity
 **minedive** networking is clearly inspired by onion routing and MIX networks to preserve users privacy and anonymity. Our goal was to find the simplest solution, but we are going to explore its limits by checking how malicious users could compromise the system, and eventually improve it.
+
 [M. Goldschlag, David & G. Reed, Michael & Syverson, Paul. (1999). Onion Routing for Anonymous and Private Internet Connections. Communications of the ACM. 42. 10.1145/293411.293443.](https://www.onion-router.net/Publications/CACM-1999.pdf) 
+
 [Dingledine, Roger & Mathewson, Nick & Syverson, Paul. (2004). Tor: The Second-Generation Onion Router. Paul Syverson. 13.] (https://www.onion-router.net/Publications/tor-design.pdf)
 
 ## Search algorithms in P2P networks
