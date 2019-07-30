@@ -24,4 +24,4 @@ While currently all requests are satisfied by letting L2 peers return results fr
 * [[Features]]
 * [[Roadmap]]
 * [[Related projects]]
-* [[Relevant literature]]
+* [[Research and technical challenges]]
