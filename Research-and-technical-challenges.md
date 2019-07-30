@@ -16,7 +16,7 @@ We plan to evaluate the impact of permanent support nodes (headless nodes we are
 [Efthymiopoulos, N., Christakidis, A., Giacomin, P., Denazis, S. and Koufopavlou, O., QoS-LiquidStream: Scalable monitoring and bandwidth control in P2P live streaming.](http://www.ict-vitalpp.upatras.gr/pdf/papers/QoS%20LiquidStream%20Scalable%20%20monitoring%20and%20bandwidth%20control%20in%20p2p%20live%20streaming.pdf)
 
 ## Interest based overlay
-We would like to make **minedive** able to create "communities of anonymous users". In this perspective it is desirable to evaluate user's interest topics and try to answer search requests with results that are consistent with them. In this contest we should also address the "search bubble" issue, and check how to overcome it. Of course, privacy will stay still core.
+We would like to make **minedive** able to create "communities of anonymous users". In this perspective it is desirable to evaluate topics of interest and try to answer search requests with results that are consistent with them. In this contest we should also address the "search bubble" issue, and check how to overcome it. Of course, privacy will stay still core.
 
 ## Result feedback and consensus over results, comments
 
