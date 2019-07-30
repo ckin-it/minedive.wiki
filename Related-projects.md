@@ -4,6 +4,7 @@
 YaCy at this time is the only P2P search engine with a consistent user base.
 It runs as a stand-alone cross-platform appliance and provides a crawler, indexing, storage and a web-based UI.
 Some [users](https://www.reddit.com/r/StallmanWasRight/comments/aiau7b/what_do_you_fellow_redditors_think_about_yacy_the/) complain about the fact YaCy is written in Java, and push for a complete rewriting with a lower level (C/C++) or a more modern (Go, Rust, Python) language.  Complaints emerged also about the UI, which is perceived somehow clumsy and confused. Some [issues](https://www.reddit.com/r/YaCy/comments/59tw8t/server_or_desktop/) emerged also when trying to run it on relatively constrained device like RPi2.
+
 PROS:
 - fully distributed
 - has a crawler
@@ -19,6 +20,7 @@ CONS:
 FAROO, now discontinued, was a quite well known P2P search engine. It was based on a freeware Windows application.
 Since it was never open sourced there is little knowledge of its internals, but one of the peculiarity was the ability to customize search and ranking according to users habits (frequency of visits, time spent on page etc.).
 Some [privacy-concerns](https://news.ycombinator.com/item?id=10389755) emerged regarding what the company was collecting from users and how it was used, and discouraged its adoption. 
+
 PROS:
 - No central server
 - Has social features
@@ -33,6 +35,7 @@ CONS:
 
 ### [SearX](https://searx.me/)
 SearX is an open source search engine that could be either consulted through its website or installed on self hosted to run as a stand alone (private) search engine. Unluckily, when used on the internet, being basically a broker for google and other search engines results, we found it unable to provide valuable content, due to API errors from Google and others.
+
 PROS:
 - could be self-hosted
 
