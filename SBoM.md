@@ -2,9 +2,9 @@
 
 minedive project is composed by three main software components:
 
-* minedive itself, a browser extensions (currently running on firefox and chrome);
-* godive, the minedive rendez-vous server reference implementation (written in go);
-* minego, a minedive headless node we will leverage on in order to develop a companion crawler;
+* [minedive](https://github.com/ckin-it/minedive) itself, a browser extensions (currently running on firefox and chrome);
+* [godive](https://github.com/ckin-it/godive), the minedive rendez-vous server reference implementation (written in go);
+* [minego](https://github.com/ckin-it/minego), a minedive headless node we will leverage on in order to develop a companion crawler;
 
 ## Dependencies
 
