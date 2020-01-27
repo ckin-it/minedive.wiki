@@ -26,3 +26,4 @@ While currently all requests are satisfied by letting L2 peers return results fr
 * [[Related projects]]
 * [[Research and technical challenges]]
 * [[SBoM]]
+* [[UI]]
