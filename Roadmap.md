@@ -1,4 +1,6 @@
 
+- [ ] security review
+- [ ] accessibility review
 - [ ] websocket disconnected protocol
 - [ ] L2 on demand key exchange 
 - [ ] client types differentiation
