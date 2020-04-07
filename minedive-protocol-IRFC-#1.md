@@ -18,7 +18,7 @@ The SWIM reference is composed by a signaling server (SSx) and an alias ASSx rec
 
 2. another peer (Bob) connect to PS and get the message.
 
-SWIM can be either Alice itself or someone else (Sergei Eisenstein), without knowledge of this detail from Bob.
+SWIM can be either Alice itself or someone else (Sergei Eisenstein), without Bob knowing it.
 
 3. Bob perform:
 
