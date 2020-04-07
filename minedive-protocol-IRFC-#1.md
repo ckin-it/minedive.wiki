@@ -41,4 +41,4 @@ SWIM can be either Alice itself or someone else (Sergei Eisenstein), without kno
 
 ## Role of PSx
 
-FIFO rate limited message board
+FIFO rate limited read once message board
