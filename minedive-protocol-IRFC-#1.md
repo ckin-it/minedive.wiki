@@ -3,9 +3,9 @@
 ## O1 demote the trust from the peer to the WSS server
 
 There is no more a single WS (RIP William Shatner) server but:
-- n (maybe 1?) publishing servers (PS)
-- n (maybe 1?) signaling servers (SS)
-- n (maybe 1?) key exchange servers (KS)
+- 1+ publishing servers (PS aka Patti Smith)
+- 1+ signaling servers (SS aka Stanislav Smirnov)
+- 1+ key exchange servers (KS aka Ken Shiro)
 
 ## Overview
 
