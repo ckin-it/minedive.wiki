@@ -11,19 +11,23 @@ There is no more a single WS (RIP William Shatner) server but:
 
 0a. a peer (Alice) connect to a Signaling Server (SS) and get a tid message containing a transient id (TSSID):
 
+```
 {
  type:"tid",
  tid:"BXNSl5DXYJ3Mg...",
 }
+```
 
 TSSID is valid while Alice is connected to SS.
 
 0b. Alice connect to a Key exchange Server (KS) and get a tid message containing a transient id there (TKSID)
 
+```
 {
  type:"tid",
  tid:"5IBhFQBTfjmL...",
 }
+```
 
 TKSID is valid while Alice is connected to KS.
 
