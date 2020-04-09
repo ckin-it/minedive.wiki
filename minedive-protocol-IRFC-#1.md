@@ -130,12 +130,14 @@ in this step Larry Niven (last node) is the previous peer we connected, if that'
 
 1. Alice send to Larry Niven (this exchange is encrypted, maybe multiple times, we depict here the original information exchanged) a TSSID request:
 
+```
 {
   type:"tssidreq"
   tid:paddedwithzeros,
   ss:"",
   garbage:morepadding?,
 }
+```
 
 Larry Niven connect to Stan in order to get a TSSID:
 
