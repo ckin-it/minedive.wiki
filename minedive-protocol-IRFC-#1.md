@@ -9,7 +9,7 @@ There is no more a single WS (RIP William Shatner) server but:
 
 ## Overview
 
-0a. a peer (Alice) connect to a Signaling Server (SS) and get a tid message containing a transient id (TSSID):
+1. a peer (Alice) connect to a Signaling Server (SS) and get a tid message containing a transient id (TSSID):
 
 ```
 {
@@ -20,7 +20,7 @@ There is no more a single WS (RIP William Shatner) server but:
 
 TSSID is valid while Alice is connected to SS.
 
-0b. Alice connect to a Key exchange Server (KS) and get a tid message containing a transient id there (TKSID)
+2. Alice connect to a Key exchange Server (KS) and get a tid message containing a transient id there (TKSID)
 
 ```
 {
@@ -31,7 +31,7 @@ TSSID is valid while Alice is connected to SS.
 
 TKSID is valid while Alice is connected to KS.
 
-1. Alice publish on a PS a read once message (ROM1) containing:
+3. Alice publish on a PS a read once message (ROM1) containing:
 - a "trusted" SWIM reference (Someone Who Isn't Me), containing:
   - a trusted signaling server SSx
   - a transient id valid on SSx (TSSID)
@@ -54,16 +54,16 @@ Alice MUST stay connected (and silent) until ROM1 is served to someone. Rational
 
 When Alice disconnects the message will be considered invalid (how to do that and minimize DoS risks?)
 
-2. another peer (Bob) connect to PS and get the message.
+4. another peer (Bob) connect to PS and get the message.
 
 SWIM can be either Alice itself or someone else (Sergei Eisenstein), without Bob knowing it.
 
-3. Bob perform:
+5. Bob perform:
 
 - a key exchange based on the ASSx alias on KSx
 - a webrtc connection with SWIM through SSx
 
-4. Alice can now communicate directly with Bob and ask him a SWIM reference each time she needs. If Alice feels the intermediate steps are enough can start to use Bob for her searches.
+6. Alice can now communicate directly with Bob and ask him a SWIM reference each time she needs. If Alice feels the intermediate steps are enough can start to use Bob for her searches.
 
 ## Role of SSx
 
