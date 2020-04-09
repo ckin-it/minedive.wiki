@@ -56,7 +56,7 @@ TKSID1 is valid while Alice is connected to KS.
  ss:"ws://stan.dive.ckin.it:6504",
  tssid:"BXNSl5DXYJ3Mg...",
  ks:"ws://ken.dive.ckin.it:6503",
- kssid:"5IBhFQBTfjmL...",
+ tksid:"5IBhFQBTfjmL...",
 }
 ```
 
