@@ -20,6 +20,8 @@ There is no more a single WS (RIP William Shatner) server but:
 
 TSSID is valid while Alice is connected to SS.
 
+note: storing the offer SDP itself is to be evaluated: memory vs roundtrips
+
 2. Alice connect to a Key exchange Server (KS) and get a tid message containing a transient id there (TKSID)
 
 ```
