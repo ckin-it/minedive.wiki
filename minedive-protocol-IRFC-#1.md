@@ -9,12 +9,46 @@ There is no more a single WS (RIP William Shatner) server but:
 
 ## Overview
 
-1. a peer (Alice) publish on a publising server a message containing:
-- a "trusted" SWIM reference (Someone Who Isn't Me)
-- trusted websocket server for Key Exchange (KSx)
-- an alias recognized by both (SWIM and KSx) of them
+0a. a peer (Alice) connect to a Signaling Server (SS) and get a tid message containing a transient id (TSSID):
 
-The SWIM reference is composed by a signaling server (SSx) and an alias ASSx recognized by SSx.
+{
+ type:"tid",
+ tid:"BXNSl5DXYJ3Mg...",
+}
+
+TSSID is valid while Alice is connected to SS.
+
+0b. Alice connect to a Key exchange Server (KS) and get a tid message containing a transient id there (TKSID)
+
+{
+ type:"tid",
+ tid:"5IBhFQBTfjmL...",
+}
+
+TKSID is valid while Alice is connected to KS.
+
+1. Alice publish on a PS a read once message (ROM1) containing:
+- a "trusted" SWIM reference (Someone Who Isn't Me), containing:
+  - a trusted signaling server SSx
+  - a transient id valid on SSx (TSSID)
+- a trusted websocket server for Key Exchange (KSx)
+- a transient id valid on KSx (TKSID)
+
+```
+{
+ type:"pub",
+ ss:"ws://stan.dive.ckin.it:6504",
+ tssid:"BXNSl5DXYJ3Mg...",
+ ks:"ws://ken.dive.ckin.it:6503",
+ kssid:"5IBhFQBTfjmL...",
+}
+```
+
+Alice MUST stay connected (and silent) until ROM1 is served to someone. Rationale: 
+ - prevent Alice receiving its own messages
+ - prevent DoS
+
+When Alice disconnects the message will be considered invalid (how to do that and minimize DoS risks?)
 
 2. another peer (Bob) connect to PS and get the message.
 
