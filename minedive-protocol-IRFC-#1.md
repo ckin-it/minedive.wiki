@@ -7,7 +7,16 @@ There is no more a single WS (RIP William Shatner) server but:
 - 1+ signaling servers (SS aka Stanislav Smirnov)
 - 1+ key exchange servers (KS aka Ken Shiro)
 
-## Overview
+## Enter the circuit
+
+## Building a circuit, an overview
+
+building a circuit is done in 3 steps:
+1. saram, get the first peer
+2. shakti, chaining other peers
+3. sehej, finally get an exit node
+
+### saram, or get the first peer
 
 1. a peer (Alice) connect to a Signaling Server (SS) and get a tid message containing a transient id (TSSID):
 
@@ -73,6 +82,12 @@ SWIM can be either Alice itself or someone else (Sergei Eisenstein), without Bob
 - allow handshakes based on SWIMs;
 
 !!! Alice could perform a direct handshake with Bob so to deanonymize who will perform searches for her, but not the opposite.
+
+### shakti, or chaining other peers
+
+
+### sehej, or get an exit node
+
 
 ## Role of KSx
 
