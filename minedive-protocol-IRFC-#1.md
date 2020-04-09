@@ -76,17 +76,19 @@ SWIM can be either Alice itself or someone else (Sergei Eisenstein), without Bob
 
 6. Alice can now communicate directly with Bob and ask him a SWIM reference each time she needs. If Alice feels the intermediate steps are enough can start to use Bob for her searches.
 
+### shakti, or chaining other peers
+
+
+### sehej, or get an exit node
+
+
+
 ## Role of SSx
 
 - provide temporary SWIM id to peers;
 - allow handshakes based on SWIMs;
 
 !!! Alice could perform a direct handshake with Bob so to deanonymize who will perform searches for her, but not the opposite.
-
-### shakti, or chaining other peers
-
-
-### sehej, or get an exit node
 
 
 ## Role of KSx
