@@ -1,18 +1,18 @@
-# websocket key registration messages
+# key registration messages
 
-## hello
+## hello (node to server)
 
 - t: (type) "hello"
 - k: (key) a base64 encoded 32 byte public key (cpk0)
 
-## puzzle
+## puzzle (server to node)
 
 - t: (type) "puzzle"
 - k: (key) a base64 encoded 32 bytes public key (spk0)
 - n: (nonce) a base64 encoded 24 bytes nonce (n)
 - p: (payload) a crypto puzzle (see [[Puzzles]]) contained in a base64 encoded encrypted message (sk0, cpk0, n)
 
-## solution
+## solution (node to server)
 
 - t: (type) "solution"
 - k: (key) a base64 encoded 32 byte public key (cpk0)
@@ -21,26 +21,36 @@
 - f: (flags) a string contaning the following characters: "e" (for exit node)
 - t: (tags) NOT IMPLEMENTED YET
 
-# websocket announce
+## announce (server to node)
 
+this message is sent periodically from the server to nodes
 
+- t: (type) "announce"
+- l: (list) a list of nodes
+
+### nodes
+
+- k: (key) a base64 encoded 32 byte public key (cpk0)
+- f: (flags) a string contaning the following characters: "e" (for exit node)
+- (tags) NOT IMPLEMENTED YET
 
 # websocket signaling
 
-those messages are forwarded as they are from the sender to the receiver.
+Those messages are forwarded as they are from the sender to the receiver.
+Nodes can use the "long term" key they published or a new ephemeral ID (in that case we )
 
-## offer
+## offer (node A to server to node B)
 
-- type: "offer"
-- from: sender temporaryID
-- to: receiver temporaryID
+- t: (type) "offer"
+- s: (sender) node A temporaryID
+- r: (receiver) node B temporaryID
 - SDP: see SDP example
 
-## answer
+## answer (node A to server to node B)
 
-- type: "offer"
-- from: sender temporaryID
-- to: receiver temporaryID
+- t: (type) "offer"
+- s: (sender) node A temporaryID 
+- r: (receiver) node B temporaryID
 - SDP: see SDP example
 
 ## SDP example
