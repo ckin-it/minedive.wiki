@@ -1,3 +1,5 @@
+PLEASE IGNORE THIS OUTDATED SPECIFICATION.
+
 Communication between the extension and the Websocket server is minimal.
 
 Objectives:
@@ -7,6 +9,25 @@ Objectives:
 * allowing nodes to get L2 public keys
 * NOT IMPLEMENTED YET: allowing nodes to rekey (after nonce depletion) [ ]
 * NOT IMPLEMENTED YET: unique ID negotiation
+
+# peer to server messages
+
+## gettid
+
+- d0: a base64 encoded public key
+
+## getkey
+
+- d0: an alias decodable only knowing the gw
+- d1: the gateway name
+
+answer:
+
+- type: key
+- d0: the same alias
+- d1: the key
+
+## getpeers
 
 Server to Peer messages:
 
