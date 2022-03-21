@@ -21,4 +21,4 @@ replying with the correct puzzle solution shows both the node has know the corre
 
 All messages exchanged are serialized in JSON.
 
-[[v2/Websocket-protocol]]
+[[Websocket-protocol]]
