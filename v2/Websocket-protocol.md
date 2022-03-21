@@ -21,12 +21,18 @@
 - f: (flags) a string contaning the following characters: "e" (for exit node)
 - t: (tags) NOT IMPLEMENTED YET
 
+nodes with wrong solutions SHALL be not informed and SHALL be kept connected while minimizing memory allocated to them.
+
 ## announce (server to node)
 
 this message is sent periodically from the server to nodes
 
 - t: (type) "announce"
-- l: (list) a list of nodes
+- l: (list) a list of nodes that provided a good solution to the puzzle.
+
+the period between announces SHALL not be fixed.
+A node can decide to disconnect from the server at any time. 
+The key SHALL be considered valid and announced after the disconnection as it could be used in communication between nodes.
 
 ### nodes
 
