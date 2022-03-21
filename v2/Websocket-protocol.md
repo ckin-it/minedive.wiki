@@ -1,3 +1,6 @@
+
+All messages exchanged are serialized in JSON.
+
 # key registration messages
 
 ## hello (node to server)

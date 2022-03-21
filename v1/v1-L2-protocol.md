@@ -1,3 +1,6 @@
+
+! DO NOT IMPLEMENT THIS. Go for v2 protocol.
+
 The L2 protocol, used for secure anonymous communication between peers not directly connected (at least, not knowing it) implements the actual WEB search, hence the possible messages are just two:
 
 * "search" - the web search performed:

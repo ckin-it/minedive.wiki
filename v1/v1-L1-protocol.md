@@ -1,3 +1,6 @@
+
+! DO NOT IMPLEMENT THIS. Go for v2 protocol.
+
 The L1 protocol, used for direct communication between peers knowing each other (after establishing a WebRTC data channel through server communication is used only for:
 
 * heartbeat
