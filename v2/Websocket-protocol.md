@@ -51,16 +51,18 @@ Nodes can use the "long term" key they published or a new ephemeral ID (in that 
 ## offer (node A to server to node B)
 
 - t: (type) "offer"
-- s: (sender) node A temporaryID
-- r: (receiver) node B temporaryID
-- SDP: see SDP example
+- s: (sender) node A temporaryID (apk0)
+- r: (receiver) node B temporaryID (bpk0)
+- n: (nonce) a base64 encoded 24 bytes nonce (n)
+- e: (encrypted SDP) a base64 encoded encrypted (apk0, bk0, n) SDP (see SDP example) 
 
 ## answer (node A to server to node B)
 
 - t: (type) "offer"
 - s: (sender) node A temporaryID 
 - r: (receiver) node B temporaryID
-- SDP: see SDP example
+- n: (nonce) a base64 encoded 24 bytes nonce (n)
+- e: (encrypted SDP) a base64 encoded encrypted (apk0, bk0, n) SDP (see SDP example) 
 
 ## SDP example
 
