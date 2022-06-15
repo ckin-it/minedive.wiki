@@ -1,68 +1,117 @@
 
 All messages exchanged are serialized in JSON.
 
-# key registration messages
+See also [[Keys notation]]
 
-## hello (node to server)
+# key registration and discovery messages
 
-- t: (type) "hello"
-- k: (key) a base64 encoded 32 byte public key (cpk0)
+## gettid (node to server)
 
-## puzzle (server to node)
+- t: (type) "gettid" 
+- D0: (register 0) key: contains a public key with which the node can be contacted, encoded in base64
+- D1: (register 1) description: contains a list of characters describing the node (e for exit, g for guard)
 
-- t: (type) "puzzle"
-- k: (key) a base64 encoded 32 bytes public key (spk0)
-- n: (nonce) a base64 encoded 24 bytes nonce (n)
-- p: (payload) a crypto puzzle (see [[Puzzles]]) contained in a base64 encoded encrypted message (sk0, cpk0, n)
+(DISCUSS: most probably this message will be became "hello" in next protocol iteration)
 
-## solution (node to server)
+## tid (server to node)
 
-- t: (type) "solution"
-- k: (key) a base64 encoded 32 byte public key (cpk0)
-- n: (nonce) a base64 encoded 24 bytes nonce (n)
-- p: (payload) the crypto puzzle solution (see [[Puzzles]]) contained in a base64 encoded encrypted message (ck0, spk0, n)
-- f: (flags) a string contaning the following characters: "e" (for exit node)
-- t: (tags) NOT IMPLEMENTED YET
+this message is sent to a node in response to "gettid"
 
-nodes with wrong solutions SHALL be not informed and SHALL be kept connected while minimizing memory allocated to them.
+- t: (type) "tid" 
+- D0: (register 0) tid: temporary ID, this is a string allowing to identify a node
 
-## announce (server to node)
+## pubk (node to server)
 
-this message is sent periodically from the server to nodes
+- t: (type) "pubk" 
+- D0: (register 0) key: contains a public key with which the node can be contacted, encoded in base64
 
-- t: (type) "announce"
-- l: (list) a list of nodes that provided a good solution to the puzzle.
+this message is used from the node to refresh their keys
 
-the period between announces SHALL not be fixed.
-A node can decide to disconnect from the server at any time. 
-The key SHALL be considered valid and announced after the disconnection as it could be used in communication between nodes.
+(note: TOFIX the key from "gettid" is not currently published by mined so a "pubk" is necessary)
 
-### nodes
+## getguard (node to server)
 
-- k: (key) a base64 encoded 32 byte public key (cpk0)
-- f: (flags) a string contaning the following characters: "e" (for exit node)
-- (tags) NOT IMPLEMENTED YET
+- t: (type) "getguard" 
+
+## guard (server to node)
+
+this is the response to "getguard"
+
+- t: (type) "guard" 
+- D0: (register 0) tid: temporary ID of a node that can be used as guard
+- D1: (register 1) URL of the server which MUST be used for getting the publick key if the node (if empty the current server can be used)
+- D2: (register 2) URL of the server which MUST be used for signaling (if empty the current server can be used)
+
+## getbridge (node to server)
+
+- t: (type) "getbridge" 
+
+## bridge (server to node)
+
+this is the response to "getbridge"
+
+- t: (type) "bridge" 
+- D0: (register 0) tid: temporary ID of a node that can be used as bridge
+- D1: (register 1) URL of the server which MUST be used for getting the publick key if the node (if empty the current server can be used)
+
+## getexit (node to server)
+
+- t: (type) "getexit" 
+
+## exit (server to node)
+
+this is the response to "getexit"
+
+- t: (type) "exit" 
+- D0: (register 0) tid: temporary ID of a node that can be used as exit
+- D1: (register 1) URL of the server which MUST be used for getting the publick key if the node (if empty the current server can be used)
+
+## getk (node to server)
+
+- t: (type) "getk"
+- D0: (register 0) tid of the node of which we want the key
+
+## k (server to node)
+
+this is the response to "getk"
+
+- t: (type) "k"
+- D0: (register 0) key: contains a public key with which the node in the "getk" message can be contacted, encoded in base64
+- D1: (register 1) tid of the node of which we want the key
+
+(TOFIX: D1 not present currently)
+
+## ping (node to server)
+
+this message is used mainly to keep-alive the connection between node and server.
+
+- t: (type) "ping"
+- D0: (register 0) data: it might be used with serialized time in order to establish latency.
+
+## pong (server to node)
+
+this is the response to "ping"
+
+- t: (type) "pong"
+- D0: (register 0) data: the same data received in the ping message
 
 # websocket signaling
 
 Those messages are forwarded as they are from the sender to the receiver.
-Nodes can use the "long term" key they published or a new ephemeral ID (in that case we )
 
 ## offer (node A to server to node B)
 
 - t: (type) "offer"
-- s: (sender) node A temporaryID (apk0)
-- r: (receiver) node B temporaryID (bpk0)
-- n: (nonce) a base64 encoded 24 bytes nonce (n)
-- e: (encrypted SDP) a base64 encoded encrypted (apk0, bk0, n) SDP (see SDP example) 
+- D0: (register 0) tid of the offering node
+- D1: (register 1) tid of the target node
+- D2: (register 2) SDP
 
 ## answer (node A to server to node B)
 
 - t: (type) "offer"
-- s: (sender) node A temporaryID 
-- r: (receiver) node B temporaryID
-- n: (nonce) a base64 encoded 24 bytes nonce (n)
-- e: (encrypted SDP) a base64 encoded encrypted (apk0, bk0, n) SDP (see SDP example) 
+- D0: (register 0) tid of the answering node
+- D1: (register 1) tid of the target node
+- D2: (register 2) SDP
 
 ## SDP example
 
